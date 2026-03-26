@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# SSL files
+*.pem
+cert.pem
+key.pem
+
+# Runtime files
+received_files/
+recived_files/
+
+# OS / editor
+.DS_Store
