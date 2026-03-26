@@ -201,9 +201,7 @@ project/
 
 ## 👨‍💻 Authors
 
-**K R Manoj,** 
-**Kushi P,** 
-**Mohamad Arfan**
+**K R Manoj** 
 
 ---
 
